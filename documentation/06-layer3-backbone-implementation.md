@@ -23,15 +23,15 @@ HQ-CORE-01:
 ```ios
 ip routing
 
-interface FastEthernet0/2
- description core01 to r1
+interface F0/2
  no switchport
  ip address 10.10.255.2 255.255.255.252
+ desc core01 to r1
  no shutdown
 
-interface Loopback0
- description RID & MGMT
+interface l0
  ip address 10.10.254.2 255.255.255.255
+ desc RID & MGMT
 ```
 
 ## Verification
