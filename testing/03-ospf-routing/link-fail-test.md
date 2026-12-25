@@ -26,14 +26,21 @@ Total unique adjacencies: 8/8
 
 ## Verification Evidence
 
+### Before Link Failure
+
+![OSPF ECMP baseline](1-beforelinkfail.png)
+
 ### During Link Failure
 
-![OSPF alternative path](1-beforelinkfail)
+![OSPF automatic failover](2-afterlinkfail.png)
 
 ### After Link Restoration
 
-![OSPF route recovery](2-afterlinkfail)
+Both OSPF adjacencies and equal-cost routes were restored.
+Three consecutive ping tests achieved 100% success.
 
 ## Conclusion
 
-OSPF successfully maintained destination reachability after the simulated link failure and restored both equal-cost paths following interface recovery.
+OSPF successfully maintained destination reachability
+after a simulated backbone link failure and restored
+both equal-cost paths following interface recovery.
