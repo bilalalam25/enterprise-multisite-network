@@ -23,7 +23,7 @@ HQ-CORE-01:
 ```ios
 ip routing
 
-interface F0/2
+interface f0/2
  no switchport
  ip address 10.10.255.2 255.255.255.252
  desc core01 to r1
