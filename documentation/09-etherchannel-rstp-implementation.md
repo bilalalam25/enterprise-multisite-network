@@ -1,4 +1,4 @@
-# IMP-005 — EtherChannel and Rapid PVST+ Implementation
+# EtherChannel and Rapid PVST+ Implementation
 
 ## 1. Objective
 
