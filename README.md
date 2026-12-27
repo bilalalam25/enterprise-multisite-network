@@ -71,16 +71,15 @@ Successfully validated failover scenarios:
 |---|---|
 | [Network Architecture](documentation/04-network-architecture.md) | Hierarchical network design and topology |
 | [IP Addressing Plan](documentation/05-ip-addressing-plan.md) | VLSM, VLANs and subnet allocation |
-| [Device Baseline Configuration](documentation/06-device-baseline-configuration.md) | Initial device configuration and secure access |
-| [Layer 3 Backbone](documentation/07-layer3-backbone-implementation.md) | Routed infrastructure and interface addressing |
-| [OSPF Implementation](documentation/08-ospf-implementation.md) | Dynamic routing and path redundancy |
-| [VLANs and Trunking](documentation/09-vlan-trunking-implementation.md) | Departmental network segmentation |
-| [EtherChannel and RSTP](documentation/10-etherchannel-rstp-implementation.md) | Layer 2 redundancy and link aggregation |
-| [Inter-VLAN Routing and HSRP](documentation/11-inter-vlan-hsrp-implementation.md) | Departmental routing and gateway redundancy |
-| [WAN Routing](documentation/12-wan-routing-implementation.md) | Inter-site connectivity |
-| [Network Services](documentation/13-network-services-implementation.md) | DHCP, DNS, NTP and NAT/PAT |
-| [Network Security](documentation/14-network-security-implementation.md) | Access restrictions and layered security |
-| [Final Validation Report](documentation/15-final-validation-report.md) | Integration, failover and configuration audit results |
+| [Layer 3 Backbone](documentation/06-layer3-backbone-implementation.md) | Routed infrastructure and interface addressing |
+| [OSPF Implementation](documentation/07-ospf-implementation.md) | Dynamic routing and path redundancy |
+| [VLANs and Trunking](documentation/08-vlan-trunking.md) | Departmental network segmentation |
+| [EtherChannel and RSTP](documentation/09-etherchannel-rstp-implementation.md) | Layer 2 redundancy and link aggregation |
+| [Inter-VLAN Routing and HSRP](documentation/10-inter-vlan-hsrp-implementation.md) | Departmental routing and gateway redundancy |
+| [WAN Routing](documentation/11-wan-routing-implementation.md) | Inter-site connectivity |
+| [Network Services](documentation/12-network-services.md) | DHCP, DNS, NTP and NAT/PAT |
+| [Network Security](documentation/13-network-security-implementation.md) | Access restrictions and layered security |
+| [Final Validation Report](documentation/14-final-validation-report.md) | Integration, failover and configuration audit results |
 
 ## Verification Evidence
 
