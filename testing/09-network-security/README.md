@@ -6,20 +6,21 @@ Verify network access restrictions, secure management access, endpoint security,
 
 ## 1. Verification Evidence
 
-| Evidence File | Description |
+| Evidence | Description |
 |---|---|
-| 01-guest-isolation-acl.png | Guest network access restrictions |
-| 02-management-access-acl.png | Restricted SSH management access |
-| 03-static-mac-addresses.png | Static secure MAC bindings |
-| 04-port-security-violation.png | Port security violation verification |
-| 05-sticky-mac-addresses.png | Sticky secure MAC bindings |
-| 06-dhcp-snooping-configuration.png | DHCP snooping configuration |
-| 07-dhcp-snooping-bindings.png | DHCP snooping binding database |
-| 08-dai-configuration.png | DAI VLAN activation |
-| 09-dai-interface-trust.png | DAI interface trust settings |
-| 10-portfast-bpdu-guard.png | Endpoint spanning-tree security configuration |
-| 11-parking-vlan.png | Unused port VLAN assignment |
-| 12-unused-port-shutdown.png | Administrative shutdown verification |
+| ![Guest ACL](01-guest-isolation-acl.png) | Guest network access restrictions |
+| ![Management ACL](02-management-access-acl.png) | Restricted SSH management access |
+| ![Static MAC](03-static-mac-addresses.png) | Static secure MAC bindings |
+| ![Port Security](04-port-security-violation.png) | Port security violation verification |
+| ![Sticky MAC](05-sticky-mac-addresses.png) | Sticky secure MAC bindings |
+| ![DHCP Snooping](06-dhcp-snooping-configuration.png) | DHCP snooping configuration |
+| ![DHCP Bindings](07-dhcp-snooping-bindings.png) | DHCP snooping binding database |
+| ![DAI Configuration](08-dai-configuration.png) | DAI VLAN activation |
+| ![DAI Trust](09-dai-interface-trust.png) | DAI interface trust settings |
+| ![PortFast and BPDU Guard](10-portfast-bpdu-guard.png) | Endpoint spanning-tree security configuration |
+| ![Parking VLAN](11-parking-vlan.png) | Unused port VLAN assignment |
+| ![Shutdown Ports](12-unused-port-shutdown.png) | Administrative shutdown verification |
+
 
 ## 2. Conclusion
 
